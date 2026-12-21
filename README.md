@@ -39,7 +39,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 ## Screenshots
 
-<img src="screenshots/01-finished-rig.jpg" alt="RIGSMITH: finished rig" width="49%"> <img src="screenshots/02-workshop-overview.jpg" alt="RIGSMITH: workshop overview" width="49%"> <img src="screenshots/03-installing-cpu.jpg" alt="RIGSMITH: installing cpu" width="49%"> <img src="screenshots/04-cable-management.jpg" alt="RIGSMITH: cable management" width="49%"> <img src="screenshots/05-rigmark-benchmark.jpg" alt="RIGSMITH: rigmark benchmark" width="49%">
+<img src="screenshots/01-finished-rig.jpg" alt="RIGSMITH: finished rig" width="49%"> <img src="screenshots/02-workshop-overview.jpg" alt="RIGSMITH: workshop overview" width="49%"> <img src="screenshots/03-installing-cpu.jpg" alt="RIGSMITH: installing cpu" width="49%"> <img src="screenshots/04-cable-management.jpg" alt="RIGSMITH: cable management" width="49%"> <img src="screenshots/05-rigmark-benchmark.jpg" alt="RIGSMITH: rigmark benchmark" width="49%"> <img src="screenshots/06-stresslab-test.jpg" alt="RIGSMITH: stresslab test" width="49%">
 
 <img src="screenshots/rigsmith-gameplay-1.gif" alt="RIGSMITH gameplay clip 1" width="49%"> <img src="screenshots/rigsmith-gameplay-2.gif" alt="RIGSMITH gameplay clip 2" width="49%">
 
