@@ -1,18 +1,47 @@
-<p align="center"><a href="https://www.youtube.com/watch?v=xcRG-JfKT2o"><img src="https://img.youtube.com/vi/xcRG-JfKT2o/maxresdefault.jpg" alt="RIGSMITH official trailer" width="100%"></a></p>
+<p align="center"><a href="https://rigsmithgame.vercel.app"><img src=".github/banner.jpg" alt="RIGSMITH: A PC building and repair simulator. Assemble, cable and test PCs, and grow a garage into a business." width="100%"></a></p>
 
-<h1 align="center">RIGSMITH</h1>
-<p align="center">A PC building and repair simulator. Assemble, cable and test PCs, and grow a garage into a business.<br>Free for Windows and macOS. By <a href="https://boseitgames.vercel.app">Boseit Games</a>.</p>
-<p align="center"><a href="https://rigsmithgame.vercel.app"><b>Website</b></a> · <a href="https://rigsmithgame.vercel.app/download"><b>Download</b></a> · <a href="https://www.youtube.com/watch?v=xcRG-JfKT2o"><b>Trailer</b></a> · <a href="https://boseit.itch.io/rigsmith"><b>itch.io</b></a></p>
+<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
+<p align="center"><a href="https://rigsmithgame.vercel.app"><b>Website</b></a> · <a href="https://rigsmithgame.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/rigsmith"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=xcRG-JfKT2o"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=rigsmith"><b>All releases</b></a></p>
 
-## Download version 1.0.1
+> [!NOTE]
+> This is the public showcase for RIGSMITH. The game is free to play but it is not open source: the source code is private, and this repository holds no game code. Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds).
 
-| Build | Link | Size |
+## Download
+
+Latest version: **<!-- sync:version:rigsmith -->1.0.1<!-- /sync -->**, released <!-- sync:date:rigsmith -->6 December 2026<!-- /sync -->.
+
+<!-- sync:downloads:rigsmith -->
+| Build | Download | Size |
 |---|---|---|
-| Windows installer (64-bit) | [Download](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-windows-x64-setup.exe) | 113 MB |
-| macOS, Apple silicon | [Download](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-macos-arm64.dmg) | 141 MB |
-| macOS, Intel | [Download](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-macos-x64.dmg) | 148 MB |
+| Windows installer (64-bit) | [RIGSMITH-1.0.1-windows-x64-setup.exe](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-windows-x64-setup.exe) | 113 MB |
+| macOS, Apple silicon | [RIGSMITH-1.0.1-macos-arm64.dmg](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-macos-arm64.dmg) | 141 MB |
+| macOS, Intel | [RIGSMITH-1.0.1-macos-x64.dmg](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.1/RIGSMITH-1.0.1-macos-x64.dmg) | 148 MB |
+<!-- /sync -->
 
-All builds and release notes: [boseit-builds releases](https://github.com/boseit-dev/boseit-builds/releases?q=rigsmith). Installed copies update themselves.
+Installed copies update themselves. Installing steps are [below](#installing).
+
+<details><summary>SHA-256 checksums</summary>
+
+<!-- sync:checksums:rigsmith -->
+| File | SHA-256 |
+|---|---|
+| `RIGSMITH-1.0.1-windows-x64-setup.exe` | `45c3ad7b24020ad486b82c80d26b2febdff72234adc1e488bfbbb4cbba25d41a` |
+| `RIGSMITH-1.0.1-macos-arm64.dmg` | `acb4d31182c2442811983b91b1b25a432b23bdcd64cb34409582912bc30789fa` |
+| `RIGSMITH-1.0.1-macos-x64.dmg` | `c261cb6e6bd28cb5508b390a27353ac9cdcd980b527bb35d9cfd3892bdf26f97` |
+<!-- /sync -->
+
+To check a download on a Mac, run `shasum -a 256` followed by the file name in Terminal. On Windows, run `certutil -hashfile` followed by the file name and `SHA256` in Command Prompt. The result should match the table.
+</details>
+
+## Trailer
+
+<a href="https://www.youtube.com/watch?v=xcRG-JfKT2o"><img src="https://img.youtube.com/vi/xcRG-JfKT2o/maxresdefault.jpg" alt="RIGSMITH official trailer on YouTube" width="100%"></a>
+
+## Screenshots
+
+<img src="screenshots/01-finished-rig.jpg" alt="RIGSMITH: finished rig" width="49%"> <img src="screenshots/02-workshop-overview.jpg" alt="RIGSMITH: workshop overview" width="49%"> <img src="screenshots/03-installing-cpu.jpg" alt="RIGSMITH: installing cpu" width="49%"> <img src="screenshots/04-cable-management.jpg" alt="RIGSMITH: cable management" width="49%"> <img src="screenshots/05-rigmark-benchmark.jpg" alt="RIGSMITH: rigmark benchmark" width="49%">
+
+<img src="screenshots/rigsmith-gameplay-1.gif" alt="RIGSMITH gameplay clip 1" width="49%"> <img src="screenshots/rigsmith-gameplay-2.gif" alt="RIGSMITH gameplay clip 2" width="49%">
 
 **RIGSMITH** is a free downloadable desktop game for Windows and macOS by Boseit Games. It is not a browser game. It is a single-player PC building and repair simulator.
 
@@ -28,9 +57,9 @@ Order the parts, seat the CPU, route the cables and press the power button. Then
 - Six staff roles and five workshop levels
 - Free Build sandbox, photo mode and 27 achievements
 
-## Latest version
+## Multiplayer
 
-Version 1.0.1, released 6 December 2026. See the [changelog](https://rigsmithgame.vercel.app/news) for what changed.
+RIGSMITH is single player only.
 
 ## Platforms and system requirements
 - **Windows:** Windows 10 or 11, 64-bit (x64), with a WebGL 2 capable GPU and up-to-date drivers.
@@ -49,6 +78,11 @@ Version 1.0.1, released 6 December 2026. See the [changelog](https://rigsmithgam
 
 Build steps are done with the mouse. Gamepad support isn't listed on the official site.
 
+## Accessibility
+- Press H (or the ? button) to open Help. It looks at what you are doing and tells you the next step, with a button that does it.
+- Build jobs have a parts checklist in the parts tray.
+- Graphics settings run from Low to High.
+
 ## Installing
 
 RIGSMITH isn't code-signed or notarised, so Windows SmartScreen and macOS each show a warning the first time you open it. That means the file has no publisher certificate, not that a problem was found. You only need to approve it once.
@@ -63,18 +97,68 @@ RIGSMITH isn't code-signed or notarised, so Windows SmartScreen and macOS each s
 - Run the installer and follow the steps. With the .zip, extract it anywhere and run RIGSMITH.exe.
 - If SmartScreen shows "Windows protected your PC", click More info, then Run anyway.
 
+## FAQ
+
+### Is it free?
+
+Yes. It is free to download and play.
+
+### Is it a browser game?
+
+No. It is a downloadable desktop game for Windows and macOS. There is no Linux, phone or console version.
+
+### Why does my Mac or PC warn me?
+
+The Windows files are not code-signed and the Mac app is ad-hoc signed only, not notarised. On Mac, right-click the app, choose Open, then Open again, or use System Settings → Privacy & Security → Open Anyway. On Windows, click More info, then Run anyway. You only need to do this once.
+
+### Do I need an account or internet?
+
+No. The whole game works offline. A free Boseit account adds cloud saves, so your careers and settings follow you between computers.
+
+### My PC won't turn on or won't POST. Is that a bug?
+
+Usually not, that is part of the game. Check the power cables (24-pin and CPU power), that the RAM is seated, and that the GPU has its power connectors. The debug LEDs on the motherboard and the Help button point at the problem.
+
+### Are the parts real?
+
+No. Every brand, product and benchmark is fictional, but the way parts fit and work together is modelled on real hardware. The game is not a guide to working on real computers.
+
+### Where are my saves?
+
+In the game's own data folder on your computer, and in the cloud too if you are signed in. Deleting the game does not delete them.
+
 ## Free Boseit account
 
 The game works fully offline. A free Boseit account adds cloud saves, so your careers and settings follow you between computers.
 
-## Screenshots
+## Support and bug reports
 
-<img src="screenshots/01-finished-rig.jpg" alt="RIGSMITH screenshot" width="49%"> <img src="screenshots/02-workshop-overview.jpg" alt="RIGSMITH screenshot" width="49%"> <img src="screenshots/03-installing-cpu.jpg" alt="RIGSMITH screenshot" width="49%"> <img src="screenshots/04-cable-management.jpg" alt="RIGSMITH screenshot" width="49%"> <img src="screenshots/05-rigmark-benchmark.jpg" alt="RIGSMITH screenshot" width="49%">
+In the game, use the main menu or Settings → Report a bug. This attaches your game version. You can also use the [RIGSMITH support page](https://rigsmithgame.vercel.app/support) or the [Boseit Games support page](https://boseitgames.vercel.app/support). To delete your Boseit account, see [account deletion](https://rigsmithgame.vercel.app/account-deletion).
 
-## Support
+## Credits and licences
 
-Report a problem or ask a question on the [Boseit Games support page](https://boseitgames.vercel.app/support).
+RIGSMITH is made by Boseit Games (Aarush). The 3D hardware, workshop and people are made for the game. Some sound effects are by Kenney (kenney.nl), public domain (CC0 1.0). The game also uses open-source software including Electron, React, Three.js, React Three Fiber, drei and Zustand, credited in the game under Credits. See the [software information page](https://rigsmithgame.vercel.app/software).
+
+## Privacy
+
+Without an account, your saves, settings and achievements stay on your computer. With a Boseit account, the game stores your email, username, display name, optional picture, cloud saves, settings and achievements. Bug reports include what you write and basic system details. Nothing is sold. Read the [RIGSMITH privacy policy](https://rigsmithgame.vercel.app/privacy) and [terms](https://rigsmithgame.vercel.app/terms).
+
+## Version history
+
+<!-- sync:history:rigsmith -->
+| Version | Released | Release notes |
+|---|---|---|
+| 1.0.1 | 6 December 2026 | [What's new in 1.0.1](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.1) |
+| 1.0.0 | 6 December 2026 | [What's new in 1.0.0](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.0) |
+| 0.1.1 | 28 October 2026 | [What's new in 0.1.1](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-0.1.1) |
+<!-- /sync -->
+
+Every release, with full notes and checksums, is on the [releases page](https://github.com/boseit-dev/boseit-builds/releases?q=rigsmith).
+
+## Security
+
+Please report security problems privately, as described in the [security policy](https://github.com/boseit-dev/rigsmith-game/security/policy). Don't post them in a public issue.
 
 ---
 
-This repository is the public showcase for RIGSMITH. The game's source code is private. Screenshots are from the real game.
+RIGSMITH © Boseit Games. All rights reserved. Screenshots and clips are from the real game.
