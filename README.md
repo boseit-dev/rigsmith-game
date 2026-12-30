@@ -1,6 +1,6 @@
 <p align="center"><a href="https://rigsmithgame.vercel.app"><img src=".github/banner.jpg" alt="RIGSMITH: A PC building and repair simulator. Assemble, cable and test PCs, and grow a garage into a business." width="100%"></a></p>
 
-<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
+<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitstudio.vercel.app">Boseit Studio</a>.</b> It is not a browser game.</p>
 <p align="center"><a href="https://rigsmithgame.vercel.app"><b>Website</b></a> · <a href="https://rigsmithgame.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/rigsmith"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=H2DCCIOcW0I"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=rigsmith"><b>All releases</b></a></p>
 
 > [!NOTE]
@@ -43,7 +43,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 <img src="screenshots/rigsmith-gameplay-1.gif" alt="RIGSMITH gameplay clip 1" width="49%"> <img src="screenshots/rigsmith-gameplay-2.gif" alt="RIGSMITH gameplay clip 2" width="49%">
 
-**RIGSMITH** is a free downloadable desktop game for Windows and macOS by Boseit Games. It is not a browser game. It is a single-player PC building and repair simulator.
+**RIGSMITH** is a free downloadable desktop game for Windows and macOS by Boseit Studio. It is not a browser game. It is a single-player PC building and repair simulator.
 
 Order the parts, seat the CPU, route the cables and press the power button. Then find out if it posts. Build, repair and upgrade PCs for customers with budgets, deadlines and opinions, and grow a garage workshop into a PC building business. Parts must be compatible and installed in the right order. Every brand and product is fictional, but the way parts fit together is modelled on real hardware.
 
@@ -133,11 +133,11 @@ The game works fully offline. A free Boseit account adds cloud saves, so your ca
 
 ## Support and bug reports
 
-In the game, use the main menu or Settings → Report a bug. This attaches your game version. You can also use the [RIGSMITH support page](https://rigsmithgame.vercel.app/support) or the [Boseit Games support page](https://boseitgames.vercel.app/support). To delete your Boseit account, see [account deletion](https://rigsmithgame.vercel.app/account-deletion).
+In the game, use the main menu or Settings → Report a bug. This attaches your game version. You can also use the [RIGSMITH support page](https://rigsmithgame.vercel.app/support) or the [Boseit Studio support page](https://boseitstudio.vercel.app/support). To delete your Boseit account, see [account deletion](https://rigsmithgame.vercel.app/account-deletion).
 
 ## Credits and licences
 
-RIGSMITH is made by Boseit Games (Aarush). The 3D hardware, workshop and people are made for the game. Some sound effects are by Kenney (kenney.nl), public domain (CC0 1.0). The game also uses open-source software including Electron, React, Three.js, React Three Fiber, drei and Zustand, credited in the game under Credits. See the [software information page](https://rigsmithgame.vercel.app/software).
+RIGSMITH is made by Boseit Studio (Aarush). The 3D hardware, workshop and people are made for the game. Some sound effects are by Kenney (kenney.nl), public domain (CC0 1.0). The game also uses open-source software including Electron, React, Three.js, React Three Fiber, drei and Zustand, credited in the game under Credits. See the [software information page](https://rigsmithgame.vercel.app/software).
 
 ## Privacy
 
@@ -162,4 +162,4 @@ Please report security problems privately, as described in the [security policy]
 
 ---
 
-RIGSMITH © Boseit Games. All rights reserved. Screenshots and clips are from the real game.
+RIGSMITH © Boseit Studio. All rights reserved. Screenshots and clips are from the real game.
