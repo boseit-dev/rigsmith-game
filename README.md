@@ -1,7 +1,7 @@
 <p align="center"><a href="https://rigsmithgame.vercel.app"><img src=".github/banner.jpg" alt="RIGSMITH: A PC building and repair simulator. Assemble, cable and test PCs, and grow a garage into a business." width="100%"></a></p>
 
 <p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
-<p align="center"><a href="https://rigsmithgame.vercel.app"><b>Website</b></a> · <a href="https://rigsmithgame.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/rigsmith"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=xcRG-JfKT2o"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=rigsmith"><b>All releases</b></a></p>
+<p align="center"><a href="https://rigsmithgame.vercel.app"><b>Website</b></a> · <a href="https://rigsmithgame.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/rigsmith"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=H2DCCIOcW0I"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=rigsmith"><b>All releases</b></a></p>
 
 > [!NOTE]
 > This is the public showcase for RIGSMITH. The game is free to play but it is not open source: the source code is private, and this repository holds no game code. Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds).
@@ -35,7 +35,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 ## Trailer
 
-<a href="https://www.youtube.com/watch?v=xcRG-JfKT2o"><img src="https://img.youtube.com/vi/xcRG-JfKT2o/maxresdefault.jpg" alt="RIGSMITH official trailer on YouTube" width="100%"></a>
+<a href="https://www.youtube.com/watch?v=H2DCCIOcW0I"><img src="https://img.youtube.com/vi/H2DCCIOcW0I/maxresdefault.jpg" alt="RIGSMITH official trailer on YouTube" width="100%"></a>
 
 ## Screenshots
 
