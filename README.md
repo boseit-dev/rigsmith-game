@@ -8,14 +8,14 @@
 
 ## Download
 
-Latest version: **<!-- sync:version:rigsmith -->1.0.2<!-- /sync -->**, released <!-- sync:date:rigsmith -->28 December 2026<!-- /sync -->.
+Latest version: **<!-- sync:version:rigsmith -->1.0.4<!-- /sync -->**, released <!-- sync:date:rigsmith -->1 January 2027<!-- /sync -->.
 
 <!-- sync:downloads:rigsmith -->
 | Build | Download | Size |
 |---|---|---|
-| Windows installer (64-bit) | [RIGSMITH-1.0.2-windows-x64-setup.exe](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.2/RIGSMITH-1.0.2-windows-x64-setup.exe) | 113 MB |
-| macOS, Apple silicon | [RIGSMITH-1.0.2-macos-arm64.dmg](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.2/RIGSMITH-1.0.2-macos-arm64.dmg) | 141 MB |
-| macOS, Intel | [RIGSMITH-1.0.2-macos-x64.dmg](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.2/RIGSMITH-1.0.2-macos-x64.dmg) | 148 MB |
+| Windows installer (64-bit) | [RIGSMITH-1.0.4-windows-x64-setup.exe](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.4/RIGSMITH-1.0.4-windows-x64-setup.exe) | 152 MB |
+| macOS, Apple silicon | [RIGSMITH-1.0.4-macos-arm64.dmg](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.4/RIGSMITH-1.0.4-macos-arm64.dmg) | 172 MB |
+| macOS, Intel | [RIGSMITH-1.0.4-macos-x64.dmg](https://github.com/boseit-dev/boseit-builds/releases/download/rigsmith-1.0.4/RIGSMITH-1.0.4-macos-x64.dmg) | 179 MB |
 <!-- /sync -->
 
 Installed copies update themselves. Installing steps are [below](#installing).
@@ -25,9 +25,9 @@ Installed copies update themselves. Installing steps are [below](#installing).
 <!-- sync:checksums:rigsmith -->
 | File | SHA-256 |
 |---|---|
-| `RIGSMITH-1.0.2-windows-x64-setup.exe` | `11c6e3f807d161b3fc7b1c7571b0358151797cfa11aa679d31406c1659090bb7` |
-| `RIGSMITH-1.0.2-macos-arm64.dmg` | `24a276d65abcb90cb24d5dc281571f569b6507feaa2d1f492f3f70f2d990a190` |
-| `RIGSMITH-1.0.2-macos-x64.dmg` | `f1a0037483cdacac65159a4ca87edc3a9e50e68de2315a53f08c0fff9eeefc50` |
+| `RIGSMITH-1.0.4-windows-x64-setup.exe` | `16fb7811b1a2beabf3f2148c5941bb99cc80296d39c7e4ae10434bb93aab7af6` |
+| `RIGSMITH-1.0.4-macos-arm64.dmg` | `39fffc0b9bda4fff3a5996d4af5a03a34002eb2c32b29b120c18f723d0b475a0` |
+| `RIGSMITH-1.0.4-macos-x64.dmg` | `e151867ede51686a8fc241e854156de4b33d41eca852f3475090f18a1638f1ca` |
 <!-- /sync -->
 
 To check a download on a Mac, run `shasum -a 256` followed by the file name in Terminal. On Windows, run `certutil -hashfile` followed by the file name and `SHA256` in Command Prompt. The result should match the table.
@@ -63,7 +63,8 @@ RIGSMITH is single player only.
 
 ## Platforms and system requirements
 - **Windows:** Windows 10 or 11, 64-bit (x64), with a WebGL 2 capable GPU and up-to-date drivers.
-- **macOS:** macOS 11 Big Sur or later, on Apple silicon (M1 or newer) or Intel (separate downloads).
+- **macOS:** macOS 13 Ventura or later, on Apple silicon (M1 or newer) or Intel (separate downloads).
+- **Older Macs:** on macOS 11 or 12, use [version 1.0.3](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.3). It has the same game, and it's the last version for older Macs.
 - **Memory:** 8 GB RAM. **Storage:** about 500 MB free.
 - **Internet:** not needed to play. It is used for cloud saves, signing in, update checks and bug reports.
 - Linux, phones and tablets aren't supported.
@@ -148,6 +149,8 @@ Without an account, your saves, settings and achievements stay on your computer.
 <!-- sync:history:rigsmith -->
 | Version | Released | Release notes |
 |---|---|---|
+| 1.0.4 | 1 January 2027 | [What's new in 1.0.4](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.4) |
+| 1.0.3 | 1 January 2027 | [What's new in 1.0.3](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.3) |
 | 1.0.2 | 28 December 2026 | [What's new in 1.0.2](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.2) |
 | 1.0.1 | 6 December 2026 | [What's new in 1.0.1](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.1) |
 | 1.0.0 | 6 December 2026 | [What's new in 1.0.0](https://github.com/boseit-dev/boseit-builds/releases/tag/rigsmith-1.0.0) |
